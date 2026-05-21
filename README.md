@@ -152,7 +152,15 @@
 * **Built with:** `Python` • `Flask Framework` • `OpenCV Core` • `Tesseract Engine`
 
 ---
+### --- Data Engineering & BI Solution
 
+#### -- SNCF BI Reports
+* Constructed a robust enterprise data warehousing pattern using an optimized **Star Schema** data model.
+* Engineered automated data extraction, normalization, and cleansing pipelines to process raw historical train delay and traffic logs.
+* Developed an interactive dashboard suite utilizing advanced time-intelligence metrics to trace network punctuality, route yield analytics, and seasonal traffic loads.
+* **Built with:** `Talend Open Studio` • `Power BI (DAX)` • `MySQL`
+
+---
 ### --- Native Mobile & System Automation
 
 #### -- ENSAVerse Mobile Ecosystem
