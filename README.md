@@ -36,8 +36,8 @@
 ### 💻 Programming Languages
 <div align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 6px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48" style="margin: 6px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 6px;" />
 </div>
 
@@ -59,15 +59,15 @@
 
 ### ⚙️ Backend Frameworks & Storage
 <div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET Core" width="48" height="48" style="margin: 6px;" />
   <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" style="margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 6px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 6px;" />
 </div>
 
-### 🔧 Native Mobile & Development Tools
+### 🔧 Cross-Platform Mobile & Dev Tools
 <div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android SDK" width="48" height="48" style="margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET MAUI" width="48" height="48" style="margin: 6px;" />
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 6px;" />
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 6px;" />
   <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 6px;" />
@@ -152,7 +152,13 @@
 * **Built with:** `Python` • `Flask Framework` • `OpenCV Core` • `Tesseract Engine`
 
 ---
-### --- Data Engineering & BI Solution
+### --- Cross-Platform Systems & Enterprise Architecture
+
+#### -- ENSAVerse Mobile Ecosystem
+* Centralized, campus-wide community engine bridging student organizations, administration, and students.
+* Implements a custom subscription engine forcing mandatory administrative feeds alongside dynamic club-channel toggles.
+* Scaled using a decoupled architecture powered by an enterprise-grade RESTful API.
+* **Built with:** `.NET MAUI (C#)` • `ASP.NET Core Web API` • `PostgreSQL` • `SignalR / FCM`
 
 #### -- SNCF BI Reports
 * Constructed a robust enterprise data warehousing pattern using an optimized **Star Schema** data model.
@@ -161,12 +167,7 @@
 * **Built with:** `Talend Open Studio` • `Power BI (DAX)` • `MySQL`
 
 ---
-### --- Native Mobile & System Automation
-
-#### -- ENSAVerse Mobile Ecosystem
-* Student campus engine relying on reactive MVVM decoupled development patterns.
-* Streamlines application compiling using native KSP processing tools with Room local persistence mapping.
-* **Built with:** `Kotlin` • `Android Architecture Components` • `SQLite`
+### --- System Automation & Utilities
 
 #### -- HealthyFlowTick Task Automator
 * Biological utility executing active background thread routine logic.
