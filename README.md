@@ -78,35 +78,34 @@
 ## 📊 Performance & Analytics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ensafusa&theme=tokyonight&bg_color=060b14&hide_border=true" alt="GitHub Contribution Velocity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ensafusa&theme=tokyonight&bg_color=060b14&hide_border=true" alt="GitHub Contribution Velocity Graph" width="100%" />
 </div>
 
 <br>
 
 <div align="center">
-  <table border="0" cellspacing="0" cellpadding="0">
-    <tr>
-      <td align="center" valign="top">
-        <img src="https://github-readme-stats-six-alpha.vercel.app/api?username=ensafusa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" alt="GitHub Stats" />
-      </td>
-      <td align="center" valign="top">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ensafusa&theme=tokyonight&hide_border=true&background=060b14" width="400" alt="GitHub Streak" />
-      </td>
-    </tr>
-    
-    <tr>
-      <td align="center" valign="top" colspan="2">
-        <br>
-        <img src="https://github-readme-stats-six-alpha.vercel.app/api/top-langs/username=ensafusa&layout=compact&theme=tokyonight&hide_border=true&bg_color=060b14&langs_count=6" width="500" alt="Language Utilization Distribution" />
-      </td>
-    </tr>
-  </table>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td align="center" valign="top">
+        <img src="https://github-readme-stats-six-alpha.vercel.app/api?username=ensafusa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" alt="GitHub Stats" />
+      </td>
+      <td align="center" valign="top">
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ensafusa&theme=tokyonight&hide_border=true&background=060b14" width="400" alt="GitHub Streak" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" colspan="2">
+        <br>
+        <img src="https://github-readme-stats-six-alpha.vercel.app/api/top-langs/?username=ensafusa&layout=compact&theme=tokyonight&hide_border=true&bg_color=060b14&langs_count=6" width="500" alt="Language Utilization Distribution" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ensafusa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=ensafusa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
 </div>
 
 ---
