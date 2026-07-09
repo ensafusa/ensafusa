@@ -17,164 +17,175 @@
 </a>
 </p>
 
----
-
-### 👋 About Me
-
-🎓 Aspiring AI & Software Engineer
-<br>🧠 Specializing in Computer Vision & Large Language Models
-<br>🚀 Architecting Secure, Low-Latency Full-Stack AI Ecosystems
-<br>🌍 Based in Morocco
-<br>💡 Passionate about turning complex data into intuitive experiences
-
----
+<p>
+<a href="#-about-me">About</a> •
+<a href="#️-technical-toolkit">Toolkit</a> •
+<a href="#-performance--analytics">Stats</a> •
+<a href="#-featured-work">Projects</a> •
+<a href="#-lets-connect">Contact</a>
+</p>
 
 </div>
+
+<br>
+
+## 🧭 About Me
+
+```yaml
+role: Aspiring AI & Software Engineer
+focus: Computer Vision · Large Language Models · Secure Full-Stack Systems
+based_in: Morocco 🇲🇦
+mission: Turning complex data into intuitive, production-ready experiences
+currently_building: An intelligent document validator for FinTech / InsurTech
+```
+
+<br>
 
 ## 🛠️ Technical Toolkit
 
-### 💻 Programming Languages
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 6px;" />
-</div>
+<table align="center" border="0">
+<tr>
+<td align="center" width="120"><b>Languages</b></td>
+<td>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>AI / NLP / CV</b></td>
+<td>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="40" height="40" />
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="40" height="40" />
+<img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="HuggingFace" width="40" height="40" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>LLMs & Accel.</b></td>
+<td>
+<img src="https://img.shields.io/badge/Llama_3.3_70B-2496ED?style=for-the-badge&logo=meta&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/Groq_LPU-F58220?style=for-the-badge&logo=fastapi&logoColor=white" height="28" />
+<img src="https://img.shields.io/badge/RT--DETR-00FFFF?style=for-the-badge&logo=analytics&logoColor=black" height="28" />
+<img src="https://img.shields.io/badge/Tesseract_OCR-4B275F?style=for-the-badge&logo=gitbook&logoColor=white" height="28" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>Backend & Data</b></td>
+<td>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET" width="40" height="40" />
+<img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40" />
+</td>
+</tr>
+<tr>
+<td align="center"><b>Mobile & Tools</b></td>
+<td>
+<img src="https://cdn.simpleicons.org/dotnet/512BD4" alt=".NET MAUI" width="40" height="40" />
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" />
+<img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="40" height="40" />
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40" />
+</td>
+</tr>
+</table>
 
-### 🤖 AI, NLP & Computer Vision
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="48" height="48" style="margin: 6px;" />
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" alt="Streamlit" width="48" height="48" style="margin: 6px;" />
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt="HuggingFace" width="48" height="48" style="margin: 6px;" />
-</div>
-
-### ⚡ Infrastructure, LLMs & Hardware Acceleration
-<div align="center">
-  <img src="https://img.shields.io/badge/Llama_3.3_70B-2496ED?style=for-the-badge&logo=meta&logoColor=white" style="margin: 4px;" />
-  <img src="https://img.shields.io/badge/Groq_LPU-F58220?style=for-the-badge&logo=fastapi&logoColor=white" style="margin: 4px;" />
-  <img src="https://img.shields.io/badge/RT--DETR-00FFFF?style=for-the-badge&logo=analytics&logoColor=black" style="margin: 4px;" />
-  <img src="https://img.shields.io/badge/Tesseract_OCR-4B275F?style=for-the-badge&logo=gitbook&logoColor=white" style="margin: 4px;" />
-</div>
-
-### ⚙️ Backend Frameworks & Storage
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET Core" width="48" height="48" style="margin: 6px;" />
-  <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="Spring Boot" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 6px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 6px;" />
-</div>
-
-### 🔧 Cross-Platform Mobile & Dev Tools
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".NET MAUI" width="48" height="48" style="margin: 6px;" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 6px;" />
-  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 6px;" />
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 6px;" />
-</div>
-
----
+<br>
 
 ## 📊 Performance & Analytics
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ensafusa&theme=tokyonight&bg_color=060b14&hide_border=true" alt="GitHub Contribution Velocity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ensafusa&theme=tokyonight&bg_color=060b14&hide_border=true" alt="GitHub Contribution Velocity Graph" width="100%" />
 </div>
 
 <br>
 
 <div align="center">
-  <table border="0" cellspacing="0" cellpadding="0">
-    <tr>
-      <td align="center" valign="top">
-        <img src="https://github-readme-stats-six-alpha.vercel.app/api?username=ensafusa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="400" alt="GitHub Stats" />
-      </td>
-      <td align="center" valign="top">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=ensafusa&theme=tokyonight&hide_border=true&background=060b14" width="400" alt="GitHub Streak" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="top" colspan="2">
-        <br>
-        <img src="https://github-readme-stats-six-alpha.vercel.app/api/top-langs/?username=ensafusa&layout=compact&theme=tokyonight&hide_border=true&bg_color=060b14&langs_count=6" width="500" alt="Language Utilization Distribution" />
-      </td>
-    </tr>
-  </table>
+  <img src="https://github-readme-stats-six-alpha.vercel.app/api?username=ensafusa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ensafusa&theme=tokyonight&hide_border=true&background=060b14" width="49%" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <br>
+  <img src="https://github-readme-stats-six-alpha.vercel.app/api/top-langs/?username=ensafusa&layout=compact&theme=tokyonight&hide_border=true&bg_color=060b14&langs_count=6" width="55%" alt="Language Utilization Distribution" />
 </div>
 
 <br>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ensafusa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=ensafusa&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="Trophies" />
 </div>
 
----
-## Projects By Field
+<br>
 
-### --- Crown Jewel: Life Savings & Succession Document Validator
-* **Domain:** FinTech / InsurTech / Intelligent Document Automation (IDA)
-* Automated ingestion pipeline for multi-document succession files.
-* Implements text extraction algorithms via localized OCR layers.
-* Performs deterministic validation across heterogeneous documents.
-* Detects fraud anomalies & routes edge-cases to human audit queues.
-* **Built with:** `Python` • `Advanced Extraction Systems` • `Risk Modeling`
+## 🚀 Featured Work
 
----
+### 💎 Crown Jewel — Life Savings & Succession Document Validator
+**Domain:** FinTech · InsurTech · Intelligent Document Automation (IDA)
 
-### --- Core AI, NLP & Language Engineering
+An automated ingestion pipeline for multi-document succession files that extracts text via localized OCR layers, runs deterministic validation across heterogeneous document types, and flags fraud anomalies for human audit review.
 
-#### -- Bangtan FAQ AI: Beyond the Story
-* Ground-up mathematical RAG engine mapping a 400+ page memoir.
-* Bypassed standard abstractions for custom TF-IDF & Cosine Similarity configurations.
-* Linked data windows to Llama 3.3 (70B) via Groq LPUs for sub-second generation speeds.
-* **Built with:** `Python` • `NLTK Vectorization` • `Groq API` • `Streamlit`
-
-#### -- DoTranslatorAI Portal
-* Dynamic full-stack translation hub handling Neural Machine Text routing protocols.
-* Runs predictive language collision logic & fluid native RTL component scaling.
-* Protected securely by a decoupled Spring Boot API wrapper system.
-* **Built with:** `Spring Boot Core` • `Vanilla JS (ES6+)` • `NMT Engines`
+`Python` · `Advanced Extraction Systems` · `Risk Modeling`
 
 ---
 
-### --- Advanced Computer Vision Pipelines
+<table>
+<tr>
+<td width="50%" valign="top">
 
-#### -- Real-Time Object Tracking System
-* High-throughput transformer detection using the state-of-the-art RT-DETR model.
-* Integrated with BoT-SORT to keep identity locks steady through structural occlusions.
-* Completely eliminates the processing latency typical of traditional NMS pipelines.
-* **Built with:** `Python` • `Computer Vision Architectures` • `Ultralytics`
+### 🧠 AI, NLP & Language Engineering
 
-#### -- WONWOO READ IT: Multilingual OCR Scanner
-* Assistive physical-to-digital image parsing web platform.
-* Deploys OpenCV Adaptive Thresholding matrices to eliminate scanning noise artifacts.
-* Handles character structural mappings for English, French, Korean, & Japanese scripts.
-* **Built with:** `Python` • `Flask Framework` • `OpenCV Core` • `Tesseract Engine`
+**Bangtan FAQ AI — Beyond the Story**
+Ground-up mathematical RAG engine mapping a 400+ page memoir, built with custom TF-IDF & cosine similarity (no off-the-shelf abstractions), connected to Llama 3.3 (70B) via Groq LPUs for sub-second generation.
+`Python` · `NLTK Vectorization` · `Groq API` · `Streamlit`
 
----
-### --- Cross-Platform Systems & Enterprise Architecture
+**DoTranslatorAI Portal**
+Full-stack translation hub with neural machine translation routing, predictive language-collision handling, and fluid RTL layout support, secured behind a decoupled Spring Boot API.
+`Spring Boot` · `Vanilla JS (ES6+)` · `NMT Engines`
 
-#### -- ENSAVerse Mobile Ecosystem
-* Centralized, campus-wide community engine bridging student organizations, administration, and students.
-* Implements a custom subscription engine forcing mandatory administrative feeds alongside dynamic club-channel toggles.
-* Scaled using a decoupled architecture powered by an enterprise-grade RESTful API.
-* **Built with:** `.NET MAUI (C#)` • `ASP.NET Core Web API` • `PostgreSQL` • `SignalR / FCM`
+</td>
+<td width="50%" valign="top">
 
-#### -- SNCF BI Reports
-* Constructed a robust enterprise data warehousing pattern using an optimized **Star Schema** data model.
-* Engineered automated data extraction, normalization, and cleansing pipelines to process raw historical train delay and traffic logs.
-* Developed an interactive dashboard suite utilizing advanced time-intelligence metrics to trace network punctuality, route yield analytics, and seasonal traffic loads.
-* **Built with:** `Talend Open Studio` • `Power BI (DAX)` • `MySQL`
+### 👁️ Computer Vision Pipelines
 
----
-### --- System Automation & Utilities
+**Real-Time Object Tracking System**
+High-throughput transformer-based detection using RT-DETR, integrated with BoT-SORT for stable identity tracking through occlusions — with no traditional NMS latency.
+`Python` · `Ultralytics` · `CV Architectures`
 
-#### -- HealthyFlowTick Task Automator
-* Biological utility executing active background thread routine logic.
-* Intelligently caches remote environmental inputs via Open-Meteo REST endpoints.
-* **Built with:** `Native Java SDK` • `AlarmManager Broadcast Receivers`
+**WONWOO READ IT — Multilingual OCR Scanner**
+Assistive physical-to-digital scanning platform using OpenCV adaptive thresholding to remove noise, supporting English, French, Korean, and Japanese script recognition.
+`Python` · `Flask` · `OpenCV` · `Tesseract`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏗️ Cross-Platform & Enterprise Systems
+
+**ENSAVerse Mobile Ecosystem**
+Campus-wide engagement platform bridging student organizations, administration, and students, with a subscription engine for mandatory admin feeds plus opt-in club channels, backed by a decoupled REST API.
+`.NET MAUI (C#)` · `ASP.NET Core` · `PostgreSQL` · `SignalR / FCM`
+
+**SNCF BI Reports**
+Enterprise data warehouse on a Star Schema model, with automated ETL pipelines for historical train delay and traffic logs, feeding a dashboard suite for punctuality and yield analytics.
+`Talend Open Studio` · `Power BI (DAX)` · `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Automation & Utilities
+
+**HealthyFlowTick Task Automator**
+Background utility running scheduled routine logic, caching live environmental data from Open-Meteo REST endpoints.
+`Native Java SDK` · `AlarmManager Broadcast Receivers`
+
+</td>
+</tr>
+</table>
+
+<br>
 
 <div align="center">
 
@@ -188,8 +199,13 @@
 
 ---
 
+## 📬 Let's Connect
+
 <p align="center">
-  <strong>Let's engineer something impact-driven together!</strong><br><br>
+  <strong>Let's engineer something impact-driven together!</strong>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/doha-el-idrissi-el-h-el-a-/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
