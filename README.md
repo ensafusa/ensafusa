@@ -17,7 +17,7 @@
 </a>
 </p>
 
-**✨ [View the full interactive portfolio →](#)** &nbsp;*(scroll animations, flip cards — link works once hosted, see note at bottom)*
+**✨ [View the full interactive portfolio →](https://ensafusa.github.io/)** &nbsp;*(scroll animations, flip cards — link works once hosted, see note at bottom)*
 
 </div>
 
